@@ -1,0 +1,2 @@
+echo "Hello, this is a message from my cloned repository!" > greetings.txt
+echo "This is the description of my repo" > README.md
